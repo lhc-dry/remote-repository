@@ -25,3 +25,6 @@ replay_pid*
 #忽略idea构建产物
 .idea/
 *.iml
+
+# WorkBuddy 本地工作记忆（与项目代码无关）
+.workbuddy/
